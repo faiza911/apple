@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+header{
+    background-color: rgb(19, 20, 19);
+    color: grey;
+    text-align: center;
+    padding: 5px;
+}
+
+header nav ul li{
+    display:inline;
+    margin-left: 70px;
+
+}
+
+.sub-nav{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 12px;
+}
+
+.sub-nav span{
+    color: blue;
+}
+
+.hero{
+    text-align: center;
+    padding-top: 40px;
+}
+
+.hero h1{
+    margin-bottom: 35px;
+}
+
+.link{
+    margin-top: 12px;
+}
+
+.link a{
+    margin: 10px;
+}
+
+.img{
+    height: 400px;
+    width: 100px;
+}
